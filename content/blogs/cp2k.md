@@ -293,7 +293,19 @@ Here is an input file generated with ASE based on the MACE pre-equilibrated geom
 &END MOTION
 
 ```
+RDF plot of the MD run:
 
+![alt text](/images/cp2k/water_rdf.png)
 
+Hydrogen bond count of the MD run:
+
+![alt text](/images/cp2k/hydrogen_bond_count.png)
+
+Potential energy, kinetic energy, and pressure during the MD run:
  
+![alt text](/images/cp2k/potential_energy.png)
+
+![alt text](/images/cp2k/kinetic_energy.png)
+
+![alt text](/images/cp2k/pressure.png)
 

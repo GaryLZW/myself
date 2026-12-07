@@ -8,7 +8,7 @@ tags:
   - Target State Optimized DFT
   - excited state
   - example
-image: /images/qbics-tso-dft/Inverted-Singlet–Triplet-Emitter.png
+image: /images/qbics-tso-dft/Inverted-Singlet-Triplet-Emitter.png
 description: "Exicted state with TSO-DFT implemented in Qbics"
 toc: true
 mathjax: true
@@ -31,9 +31,9 @@ Hund’s rule argues that for the same electron configuration, the term with the
 
 Inverted Singlet–Triplet Emitters have an inverted Single-Triplet energy gap, which is important for for triplet harvesting *via* reverse intersystem crossing (RISC).
 
-$\Delta E = E_{S} - E_{T}$ should be negative for this molecule.
+\\(\Delta E = E_{S} - E_{T}\\) should be negative for this molecule.
 
-### Ground state (S$_{0}$) for the optimized structure 
+### Ground state (S\\(_{0}\\)) for the optimized structure 
 
 This molecule has 94 electrons and 226 orbitals.
 
@@ -51,7 +51,7 @@ HOMO-LUMO (47-48) gap: 3.402 eV
 The singlet ground state energy is -603.16445325 Hartree
 
 
-### Triplet ground state (T$_{1}$)
+### Triplet ground state (T\\(_{1}\\))
 
 The calculation of triplet state can lead often lead to high-energy solutions. Therefore, it is recommended that the triplet state calculation should use the ground state wave function as initial guess. 
 
@@ -98,7 +98,7 @@ Beta HOMO-LUMO (46-47) gap:  1.597 eV
    ...
 ```
 
-### Singlet excited state (S$_{1}$)
+### Singlet excited state (S\\(_{1}\\))
 
 In the singlet excited state, the 2 singly occupied orbitals are still 47 and 48, but they coupled to a singlet state. The input file is
 ```
@@ -156,7 +156,7 @@ One is the orbitals removing alpha 47 and beta 170 (the highest one, to ensure t
 > singlet excited state:             -603.08607759 Hartree
 
 
-$\Delta E = E_{S} - E_{T} = -0.0042258 Hartree = -0.115 eV$
+$$\Delta E = E_{S} - E_{T} = -0.0042258 Hartree = -0.115 eV$$
 
 This result matches the literature result (red number).
 
